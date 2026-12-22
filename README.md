@@ -90,3 +90,9 @@ Open the local URL displayed in the terminal.
 ## 10. Conclusion
 
 This project demonstrates the use of machine learning and audio feature extraction for voice-based age estimation, gender classification and emotion detection through a Streamlit graphical user interface.
+
+## Demo Video
+
+Watch the project demonstration here:
+
+[Click here to watch Age and Emotion Detection Demo](https://drive.google.com/file/d/1odcAMJVJxWyrW4BCJA3xcQ_d_KyuOyU-/view?usp=sharing)
